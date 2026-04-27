@@ -3,7 +3,7 @@
 MotionModel::MotionModel()
     : dt_(0.01),
       position_noise_(0.01),
-      velocity_noise_(0.1),
+      velocity_noise_(0.5),
       measurement_noise_(0.05) {
     F_.setIdentity();
     H_.setZero();
